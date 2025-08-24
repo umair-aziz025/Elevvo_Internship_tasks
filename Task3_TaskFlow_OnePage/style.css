@@ -1,0 +1,207 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: linear-gradient(120deg, #f8fafc 0%, #e0e7ef 100%);
+  color: #22223b;
+}
+.hero.redesigned-hero {
+  background: linear-gradient(120deg, #4ea8de 60%, #9f7aea 100%);
+  color: #fff;
+  padding: 4rem 1rem 3rem 1rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  z-index: 2;
+  position: relative;
+}
+.hero-logo {
+  width: 90px;
+  height: 90px;
+  border-radius: 20px;
+  box-shadow: 0 4px 24px rgba(34,34,59,0.12);
+  background: #fff;
+  padding: 0.5rem;
+}
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 2px;
+}
+.hero-content p {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+}
+.hero-bg-anim {
+  position: absolute;
+  top: -80px;
+  left: 50%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, #9f7aea55 0%, #4ea8de00 80%);
+  transform: translateX(-50%);
+  z-index: 1;
+  animation: heroBgAnim 8s linear infinite alternate;
+}
+@keyframes heroBgAnim {
+  0% { filter: blur(0px); }
+  100% { filter: blur(16px); }
+}
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 260px;
+  max-width: 340px;
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  background: rgba(255,255,255,0.95);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(34,34,59,0.10);
+  margin-bottom: 1.5rem;
+  position: relative;
+  opacity: 0;
+  transform: translateY(40px) scale(0.98);
+  transition: opacity 0.7s cubic-bezier(.4,2,.6,1), transform 0.7s cubic-bezier(.4,2,.6,1);
+}
+.testimonial-card.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.user-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(34,34,59,0.10);
+}
+.user-name {
+  font-weight: bold;
+  color: #4ea8de;
+  font-size: 1.1rem;
+}
+.user-role {
+  display: block;
+  font-size: 0.95rem;
+  color: #9f7aea;
+}
+.testimonial-text {
+  font-size: 1.1rem;
+  color: #22223b;
+  margin-top: 0.5rem;
+}
+.cta-btn {
+  background: #fff;
+  color: #4ea8de;
+  padding: 0.9rem 2.2rem;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 2px 12px rgba(34,34,59,0.08);
+  transition: background 0.2s, color 0.2s;
+}
+.cta-btn:hover {
+  background: #9f7aea;
+  color: #fff;
+}
+.features, .testimonials, .pricing {
+  padding: 3rem 1rem 2rem 1rem;
+  text-align: center;
+}
+.features h2, .testimonials h2, .pricing h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+.feature-cards, .testimonial-cards, .pricing-cards {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(34,34,59,0.08);
+  padding: 2rem 1.5rem;
+  min-width: 220px;
+  max-width: 320px;
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card span {
+  font-size: 2.2rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+.card.highlight {
+  border: 2px solid #4ea8de;
+  box-shadow: 0 8px 32px rgba(78,168,222,0.12);
+  transform: scale(1.05);
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.04);
+  box-shadow: 0 8px 32px rgba(159,122,234,0.12);
+}
+.pricing-cards .card {
+  min-width: 180px;
+}
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 0.5rem;
+}
+.footer-redesigned {
+  background: linear-gradient(90deg, #22223b 60%, #4ea8de 100%);
+  color: #fff;
+  padding: 2rem 0 1.2rem 0;
+  text-align: center;
+  box-shadow: 0 -2px 16px rgba(34,34,59,0.08);
+}
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+.footer-links {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 0.2rem;
+}
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.05rem;
+  transition: color 0.2s;
+}
+.footer-links a:hover {
+  color: #4ea8de;
+}
+.footer-copy {
+  font-size: 1rem;
+  color: #e0e7ef;
+}
+@media (max-width: 900px) {
+  .feature-cards, .testimonial-cards, .pricing-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}

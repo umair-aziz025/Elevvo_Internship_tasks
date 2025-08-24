@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg, #f8fafc 0%, #e0e7ef 100%);
+}
+.form-container {
+  max-width: 400px;
+  margin: 5vh auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(34,34,59,0.08);
+  padding: 2.5rem 2rem;
+}
+form h2 {
+  text-align: center;
+  color: #4ea8de;
+  margin-bottom: 1.5rem;
+}
+.input-group {
+  margin-bottom: 1.2rem;
+}
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #22223b;
+  font-weight: 500;
+}
+input, textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #e0e7ef;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f8fafc;
+  transition: border 0.2s;
+}
+input:focus, textarea:focus {
+  border: 1.5px solid #4ea8de;
+  outline: none;
+}
+button {
+  width: 100%;
+  padding: 0.9rem;
+  background: linear-gradient(90deg, #4ea8de, #9f7aea);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: linear-gradient(90deg, #9f7aea, #4ea8de);
+}
+.error {
+  color: #e63946;
+  font-size: 0.9rem;
+  height: 1.1em;
+  display: block;
+}
+@media (max-width: 500px) {
+  .form-container {
+    padding: 1.2rem 0.5rem;
+  }
+}
